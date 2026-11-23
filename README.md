@@ -34,6 +34,8 @@ Edit `prompts.json` in each folder to queue your own prompts. Every supported pa
 
 ## MCP server
 
+[![Flow Music MCP connector](https://glama.ai/mcp/connectors/net.useapi/flowmusic/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/flowmusic)
+
 useapi.net also runs a hosted [Model Context Protocol](https://modelcontextprotocol.io) server for Flow Music, so an AI assistant such as Claude Code, Cursor or VS Code Copilot can use it with your Flow Music subscription. It has 18 tools: songs with Lyria from a description, your own lyrics or lyrics the model writes; extend, replace a section, cover, remix lyrics, audio effects and stems; reference uploads; credits and jobs. Nothing to install or run locally.
 
 - Endpoint: `https://api.useapi.net/v1/flowmusic/mcp`
