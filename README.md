@@ -78,6 +78,19 @@ gemini extensions install https://github.com/useapi/flowmusic-api
 
 The install asks for your useapi.net API token and keeps it in the system keychain. Change it later with `gemini extensions config useapi-flowmusic`, and check the connection with `gemini mcp list`.
 
+## One Google AI plan, four APIs
+
+The same Google account and Google AI plan (Plus, Pro or Ultra) run four useapi.net APIs. Each one spends its own allowance (Flow credits, Vids seconds, Notebook usage, Flow Music credits), so none takes from another, and one useapi.net subscription covers all four.
+
+| API | What it makes | Examples | Docs |
+|---|---|---|---|
+| Google Flow | Veo 3.1 and Omni 1.2 Flash video, Nano Banana images, Google Flow Agent chat | [useapi/google-flow-api](https://github.com/useapi/google-flow-api) | [Google Flow API](https://useapi.net/docs/api-google-flow-v1?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api) |
+| Google Vids | Omni 1.2 Flash video and voiced AI avatars, from Vids' own monthly allowance, no captcha | [useapi/google-vids-api](https://github.com/useapi/google-vids-api) | [Google Vids API](https://useapi.net/docs/api-google-vids-v1?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api) |
+| Gemini Notebook (NotebookLM) | Podcasts, video overviews and Deep Research from web pages, PDFs and YouTube | [useapi/notebooklm-api](https://github.com/useapi/notebooklm-api) | [Gemini Notebook (NotebookLM) API](https://useapi.net/docs/api-gemini-notebook-v1?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api) |
+| **Google Flow Music** | Full songs with Lyria 3.5 and Lyria 3 Pro | this repo | [Google Flow Music API](https://useapi.net/docs/api-flowmusic-v1?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api) |
+
+What each plan makes in a month across all four: [Can You Use Your Google AI Subscription Through an API?](https://useapi.net/docs/articles/google-ai-subscription-api?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api#one-account)
+
 ## Common questions
 
 <!-- Official API figures, verified 2026-10-18: https://ai.google.dev/gemini-api/docs/pricing (Lyria 3.5 and Lyria 3 Pro Preview $0.08 per song). No public Flow Music developer API on flowmusic.app. Plan figures: useapi.net/docs/api-flowmusic-v1 price table, re-read 2026-10-22 (5 credits a song, Member $64 = 30,000 credits = ~6,000 songs = $0.011). Google AI included plans (Plus → Starter, Pro → Plus, Ultra → Member): Google One help 16882689 / 14534406 / 16286513 read 2026-11-07, quoted in the comment under the intro. -->
