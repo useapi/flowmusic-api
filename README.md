@@ -114,6 +114,8 @@ What each plan makes in a month across all four: [Can You Use Your Google AI Sub
 
 中文文章（Google AI Plus、Pro、Ultra 各含多少 Flow Music 积分和歌曲）：[Google AI 订阅能用 API 调用吗？Plus、Pro 和 Ultra 套餐各能得到什么](https://useapi.net/docs/articles/google-ai-subscription-api-zh?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api)。完整文档：[Flow Music API](https://useapi.net/docs/api-flowmusic-v1?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api)。
 
+Google Flow Music 现在能用吗？查看[状态页面](https://useapi.net/status?api=flowmusic&utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api)。
+
 ## 日本語の説明
 
 [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api) の Google Flow Music API の、Node.js のサンプルです。Google の Lyria 3.5 と Lyria 3 Pro で、ボーカル入りまたはインストゥルメンタルのフル尺の曲を自作の歌詞でも生成するサードパーティの REST API で、カバー、リミックス、延長、ステムにも対応しています。
@@ -125,6 +127,8 @@ What each plan makes in a month across all four: [Can You Use Your Google AI Sub
 - サンプル `lyria-music/` は `prompts.json` からプロンプトのリストを読み込み、Lyria 3.5 または Lyria 3 Pro（プロンプトごとに `model` を指定）で曲を一括生成し、完成した曲をすべてダウンロードします。
 
 日本語の記事：[Google AI のサブスクは API で使える？Plus・Pro・Ultra で毎月できること](https://useapi.net/docs/articles/google-ai-subscription-api-ja?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api)。ドキュメント全体：[Flow Music API](https://useapi.net/docs/api-flowmusic-v1?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api)。
+
+Google Flow Music は今動いていますか？[ステータスページ](https://useapi.net/status?api=flowmusic&utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api)をご覧ください。
 
 ## Sobre este repositório
 
@@ -138,6 +142,8 @@ Exemplos em Node.js da Google Flow Music API da [useapi.net](https://useapi.net/
 
 Artigo em português: [Dá para usar a assinatura do Google AI por API? O que os planos Plus, Pro e Ultra oferecem](https://useapi.net/docs/articles/google-ai-subscription-api-pt?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api). Documentação completa: [Flow Music API](https://useapi.net/docs/api-flowmusic-v1?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api).
 
+O Google Flow Music está funcionando agora? Veja a [página de status](https://useapi.net/status?api=flowmusic&utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api).
+
 ## Về repo này
 
 Ví dụ Node.js cho Google Flow Music API của [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api), một REST API của bên thứ ba tạo bài hát hoàn chỉnh bằng Lyria 3.5 và Lyria 3 Pro của Google, có lời hoặc không lời, với lời bài hát của riêng bạn, cùng cover, remix, kéo dài bài và tách stem.
@@ -149,6 +155,8 @@ Ví dụ Node.js cho Google Flow Music API của [useapi.net](https://useapi.net
 - Ví dụ `lyria-music/` đọc danh sách prompt từ `prompts.json`, tạo hàng loạt bài hát bằng Lyria 3.5 hoặc Lyria 3 Pro (`model` theo từng prompt) và tải về mọi bài đã xong.
 
 Bài viết tiếng Việt: [Dùng gói Google AI qua API được không? Plus, Pro và Ultra cho bạn những gì](https://useapi.net/docs/articles/google-ai-subscription-api-vi?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api). Tài liệu đầy đủ: [Flow Music API](https://useapi.net/docs/api-flowmusic-v1?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api).
+
+Google Flow Music hiện có đang hoạt động không? Xem [trang trạng thái](https://useapi.net/status?api=flowmusic&utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api).
 
 ## Tentang repo ini
 
@@ -162,6 +170,8 @@ Ini adalah contoh kode Node.js untuk Google Flow Music API dari [useapi.net](htt
 
 Artikel bahasa Indonesia (kredit dan jumlah lagu Flow Music di setiap paket Google AI): [Bisakah Langganan Google AI Dipakai Lewat API? Isi Paket Plus, Pro dan Ultra](https://useapi.net/docs/articles/google-ai-subscription-api-id?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api). Dokumentasi lengkap: [Flow Music API](https://useapi.net/docs/api-flowmusic-v1?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api).
 
+Apakah Google Flow Music sedang berfungsi sekarang? Lihat [halaman status](https://useapi.net/status?api=flowmusic&utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api).
+
 ## เกี่ยวกับ repo นี้
 
 นี่คือตัวอย่างโค้ด Node.js สำหรับ Google Flow Music API ของ [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api) ซึ่งเป็น API ของบุคคลที่สาม ใช้สร้างเพลงเต็มเพลงทั้งแบบมีเสียงร้องและดนตรีล้วนด้วย Lyria 3.5 หรือ Lyria 3 Pro ของ Google ใส่เนื้อเพลงเองได้ และทำคัฟเวอร์ รีมิกซ์ ต่อความยาวเพลง แทนที่ท่อนเพลง และแยกสเต็มได้
@@ -174,9 +184,13 @@ Artikel bahasa Indonesia (kredit dan jumlah lagu Flow Music di setiap paket Goog
 
 บทความภาษาไทย (แต่ละแพ็กเกจ Google AI ได้เครดิตและเพลง Flow Music เท่าไร): [ใช้แพ็กเกจ Google AI ผ่าน API ได้ไหม? Plus, Pro และ Ultra ได้อะไรบ้าง](https://useapi.net/docs/articles/google-ai-subscription-api-th?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api) เอกสารฉบับเต็ม: [Flow Music API](https://useapi.net/docs/api-flowmusic-v1?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api)
 
+Google Flow Music ใช้งานได้ตอนนี้ไหม ดู[หน้าสถานะ](https://useapi.net/status?api=flowmusic&utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api)
+
 ## About useapi.net
 
 [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api) is a third-party REST API for AI websites. The Flow Music API runs on your [Flow Music subscription](https://www.flowmusic.app/pricing), or on the Flow Music plan included with [Google AI Plus](https://support.google.com/googleone/answer/16882689), [Google AI Pro](https://support.google.com/googleone/answer/14534406) or [Google AI Ultra](https://support.google.com/googleone/answer/16286513), so you generate at its plan credit prices instead of metered developer pricing. See the [model matrix](https://useapi.net/model-matrix?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api) and pricing on the [API overview](https://useapi.net/docs/api-flowmusic-v1?utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api).
+
+Is Google Flow Music working right now? See the [status page](https://useapi.net/status?api=flowmusic&utm_source=github.com&utm_medium=referral&utm_campaign=flowmusic-api).
 
 Visit our [Discord Server](https://discord.gg/w28uK3cnmF) or [Telegram Channel](https://t.me/use_api) for any support questions and concerns.
 
