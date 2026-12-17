@@ -1,9 +1,9 @@
 /*
 
-Script version 1.1, October 18, 2026
+Script version 1.2, December 16, 2026
 
 Script to batch-generate music using prompts with the Flow Music API v1 by useapi.net 🚀
-Generates complete songs with Google's Lyria 3.5 or Lyria 3 Pro (the default) via the music endpoint.
+Generates complete songs with Google's Lyria 4 (the default) or Lyria 3.5 via the music endpoint.
 For more details visit https://useapi.net/docs/api-flowmusic-v1/post-flowmusic-music
 
 Installation Instructions:
@@ -38,6 +38,7 @@ Changelog:
 
 - July 19, 2026: Initial release. Submits prompts to the music endpoint in async mode and downloads the resulting m4a clips.
 - October 18, 2026: Pass an optional per-prompt `model` (`lyria-3.5` or `lyria-3-pro`, the default) through to the music endpoint.
+- December 16, 2026: Lyria 4 is the default model. The script accepts `model`, `refAudio1`..`refAudio10` and `refImage1`..`refImage10` in prompts.json.
 
 */
 
@@ -62,7 +63,8 @@ const urlJobs = 'https://api.useapi.net/v1/flowmusic/jobs/';
 // Utility to sleep for given milliseconds
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-const elapsedTimeSec = (start) => (Date.now() - start) / 1000;
+// refAudio1..refAudio10 (your own recordings) and refImage1..refImage10 (pictures)
+const isReference = (key) => /^ref(Audio|Image)([1-9]|10)$/.test(key);
 
 // Function to fetch configured Flow Music API accounts
 async function fetchAccounts(apiToken) {
@@ -85,8 +87,10 @@ async function fetchAccounts(apiToken) {
 // Returns the HTTP status; on 201 the jobid is appended to RESULTS_FILE.
 async function submitMusic(apiToken, email, prompt, index) {
     const { prompt: text, instrumental, lyrics, ghostwriter, model } = prompt;
+    // References are ids from POST /files: https://useapi.net/docs/api-flowmusic-v1/post-flowmusic-files
+    const references = Object.fromEntries(Object.entries(prompt).filter(([key]) => isReference(key)));
 
-    console.log(`🚀 ${model || 'lyria-3-pro'} » Prompt #${index} • account ${email} • ${instrumental ? 'instrumental' : 'auto vocals'} …`);
+    console.log(`🚀 ${model || 'lyria-4'} » Prompt #${index} • account ${email} • ${instrumental ? 'instrumental' : 'auto vocals'} …`);
 
     const body = JSON.stringify({
         email,
@@ -95,6 +99,7 @@ async function submitMusic(apiToken, email, prompt, index) {
         lyrics,
         ghostwriter,
         model,
+        ...references,
         mode: 'async'
     });
 
@@ -239,7 +244,7 @@ async function main() {
         process.exit(1);
     }
 
-    console.info('Script v1.0');
+    console.info('Script v1.2');
 
     console.info('Node version is: ' + process.version);
 
@@ -306,9 +311,9 @@ async function execute(apiToken, email, promptFile) {
 
     // Parameters accepted by this script for the music endpoint.
     // See https://useapi.net/docs/api-flowmusic-v1/post-flowmusic-music for the full parameter set.
-    const supportedParams = ['prompt', 'instrumental', 'lyrics', 'ghostwriter'];
+    const supportedParams = ['prompt', 'instrumental', 'lyrics', 'ghostwriter', 'model'];
 
-    const invalidKeys = (prompt) => Object.keys(prompt).filter(key => !key.startsWith('__') && !supportedParams.includes(key));
+    const invalidKeys = (prompt) => Object.keys(prompt).filter(key => !key.startsWith('__') && !supportedParams.includes(key) && !isReference(key));
 
     for (let i = 1; i <= prompts.length; i++) {
         const prompt = prompts[i - 1];

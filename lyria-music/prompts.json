@@ -1,18 +1,20 @@
 [
     {
-        "prompt": "lo-fi hip hop, mellow piano, 80 bpm. By default the model decides whether to sing based on your prompt."
+        "__note": "Keys that start with __ are notes for you and are not sent. Without a model, Lyria 4 makes the song.",
+        "prompt": "Lo-fi hip hop, mellow piano, 80 bpm, around 60 seconds"
     },
     {
-        "prompt": "warm indie folk ballad, acoustic guitar, soft female vocals, 70 bpm, wistful and hopeful",
+        "prompt": "Warm indie folk ballad, acoustic guitar, soft female vocals, 70 bpm, wistful and hopeful",
         "ghostwriter": "pro",
+        "model": "lyria-4"
+    },
+    {
+        "prompt": "Energetic synthwave, driving bass, retro 80s, 120 bpm",
+        "instrumental": true,
         "model": "lyria-3.5"
     },
     {
-        "prompt": "energetic synthwave, driving bass, retro 80s, 120 bpm",
-        "instrumental": true
-    },
-    {
-        "prompt": "soulful R&B, lush keys, 90 bpm. Provide your own [Verse]/[Chorus]-tagged lyrics to force a vocal render of those exact words. For all parameters see https://useapi.net/docs/api-flowmusic-v1/post-flowmusic-music",
+        "prompt": "Soulful R&B, lush keys, 90 bpm, a warm female lead",
         "lyrics": "[Verse 1]\nCity lights blur in the rain\n[Chorus]\nAnd I will wait for the morning sun"
     }
 ]
